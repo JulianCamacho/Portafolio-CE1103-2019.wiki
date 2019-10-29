@@ -9,4 +9,10 @@
     * [Patrón Facade](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/2.4.-Patr%C3%B3n-Facade)
     * [Patrón Singleton](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/2.5.-Patr%C3%B3n-Singleton)
     * [Patrón Builder](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/2.6.-Patr%C3%B3n-Builder)
-
+* [Estructuras de Datos Lineales](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.-Estructuras-de-Datos-Lineales)
+    * [Arrays](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.1-Arrays)
+    * [Listas Simplemente Enlazadas](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.2.-Listas-Simplemente-Enlazadas)
+    * [Listas Doblemente Enlazadas](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.3.-Listas-Doblemente-Enlazadas)
+    * [Listas Circulares](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.4.-Listas-Circulares)
+    * [Pilas](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.5.-Pilas)
+    * [Colas](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/3.6.-Colas)
