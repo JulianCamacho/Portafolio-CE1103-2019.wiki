@@ -20,3 +20,13 @@
     * [**Selection Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.1.-Selection-Sort)
     * [**Bubble Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.2.-Bubble-Sort)
     * [**Quick Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.3.-QuickSort)
+    * [**Merge Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.4.-MergeSort)
+    * [**Radix Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.5.-Radix-Sort)
+    * [**Binary Search**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/5.-Binary-Search)
+* **Árboles**
+    * [**Árboles Binarios**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/6.-%C3%81rboles-Binarios)
+    * [**Árboles AVL**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/7.-%C3%81rboles-AVL)    
+    * [**Árboles B**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/8.-%C3%81rboles-B)
+    * [**Árboles de expresión**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/9.-%C3%81rboles-de-Expresi%C3%B3n)
+* **Estructuras de Datos Generales**
+    * [**Grafos**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/9.1.-Grafos)
