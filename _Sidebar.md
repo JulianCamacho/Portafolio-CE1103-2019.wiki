@@ -20,6 +20,7 @@
     * [**Selection Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.1.-Selection-Sort)
     * [**Bubble Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.2.-Bubble-Sort)
     * [**Quick Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.3.-QuickSort)
+    * [**Insetion Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.6.-Insertion-Sort)
     * [**Merge Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.4.-MergeSort)
     * [**Radix Sort**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/4.5.-Radix-Sort)
     * [**Binary Search**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/5.-Binary-Search)
