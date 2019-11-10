@@ -31,4 +31,5 @@
     * [**Árboles de expresión**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/9.-%C3%81rboles-de-Expresi%C3%B3n)
 * **Estructuras de Datos Generales**
     * [**Grafos**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/9.1.-Grafos)
+    * [**Rutas entre nodos**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/9.2.-Rutas-entre-nodos)
 * [**Actividades en Clase**](https://github.com/JulianCamacho/Portafolio-CE1103-2019/wiki/9.9-Actividades-en-Clase)
